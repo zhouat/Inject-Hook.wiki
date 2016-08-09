@@ -1,5 +1,5 @@
 ## Hook org.apache.http 包中的 HttpPost 请求
-```
+``` java
 XposedHelpers.findAndHookMethod("org.apache.http.impl.client.AbstractHttpClient", loadPackageParam.classLoader, "execute", HttpUriRequest.class, new XC_MethodHook() {
 
     @Override
@@ -25,6 +25,7 @@ if (apiLevel >= 23) {
     XposedHelpers.findAndHookMethod("libcore.net.http.HttpURLConnectionImpl", loadPackageParam.classLoader, "getInputStream", URLGetInputStreamHook);
 }
 ```
+## http payload
 ```
 XposedHelpers.findAndHookConstructor("java.net.URL", loadPackageParam.classLoader, String.class, new XC_MethodHook() {
     @Override
