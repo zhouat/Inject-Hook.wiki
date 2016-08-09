@@ -38,8 +38,8 @@ XposedHelpers.findAndHookConstructor("java.net.URL", loadPackageParam.classLoade
     }
 });
 ```
-```
-##  所有网络 IO，本地 IO 等 IO 错误都会被捕获 
+##  所有网络 IO，本地 IO 等 IO 错误都会被捕获
+``` 
 XposedBridge.hookAllConstructors(IOException.class, new XC_MethodHook() {
     @Override
     protected void afterHookedMethod(MethodHookParam param) throws Throwable {
