@@ -53,5 +53,25 @@ frameworks/base/services/java/com/android/server/wm/WindowManagerService.java#st
 com.android.server.wm.WindowManagerService#isSystemSecure ,false
 com.android.server.wm.WindowManagerService#checkCallingPermission ,true
 
+## UserAgentString
+android.webkit.WebView#loadUrl
+``` 
+Object thisObj = param.thisObject;
+String UserAgentString = null;
+if (thisObj instanceof WebView) {
+   UserAgentString = ((WebView) thisObj).getSettings().getUserAgentString();
+}
+``` 
+
+## StartActivity
+android.app.Instrumentation#execStartActivity
+
+##EditText
+android.widget.EditText#getText
+
+## https
+org.apache.http.conn.ssl.AbstractVerifier#verify
+
+
 Ref:
 https://github.com/rovo89/XposedBridge/wiki/Development-tutorial
