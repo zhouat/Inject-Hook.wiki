@@ -48,7 +48,10 @@ XposedBridge.hookAllConstructors(IOException.class, new XC_MethodHook() {
 });
 ```
 
-
+## monkeyrunner
+frameworks/base/services/java/com/android/server/wm/WindowManagerService.java#startViewServer
+com.android.server.wm.WindowManagerService#isSystemSecure ,false
+com.android.server.wm.WindowManagerService#checkCallingPermission ,true
 
 Ref:
 https://github.com/rovo89/XposedBridge/wiki/Development-tutorial
