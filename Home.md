@@ -73,5 +73,8 @@ android.widget.EditText#getText
 org.apache.http.conn.ssl.AbstractVerifier#verify
 
 
+Got hook:
+http://gslab.qq.com/article-32-1.html
+
 Ref:
 https://github.com/rovo89/XposedBridge/wiki/Development-tutorial
