@@ -72,6 +72,8 @@ android.widget.EditText#getText
 ## https
 org.apache.http.conn.ssl.AbstractVerifier#verify
 
+## getCookie
+com.android.webview.chromium.CookieManagerAdapter#getCookie
 
 Got hook:
 http://gslab.qq.com/article-32-1.html
