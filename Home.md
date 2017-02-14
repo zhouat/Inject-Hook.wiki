@@ -78,5 +78,8 @@ com.android.webview.chromium.CookieManagerAdapter#getCookie
 Got hook:
 http://gslab.qq.com/article-32-1.html
 
+## cert
+android.content.pm.PackageParser#collectCertificates
+
 Ref:
 https://github.com/rovo89/XposedBridge/wiki/Development-tutorial
